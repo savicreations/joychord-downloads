@@ -4,7 +4,7 @@ Official downloads for JoyChord — a free chord instrument plugin. Play one not
 **[Download the latest version](https://github.com/savicreations/joychord-downloads/releases/latest)** · Windows 10/11 (VST3)
 
 ## Install on Windows
-1. Download `JoyChord-<version>-Windows-VST3.zip` and unzip it.
+1. Download `JoyChord-Windows-VST3.zip` and unzip it.
 2. Copy the whole `JoyChord.vst3` folder into `C:\Program Files\Common Files\VST3`.
 3. Rescan plugins in your DAW (FL Studio, Ableton Live or any VST3 host) and load JoyChord as an instrument.
 
